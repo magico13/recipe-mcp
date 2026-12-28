@@ -26,7 +26,8 @@ async def app_lifespan(app: FastAPI):
 
 
 # Create MCP ASGI app (path="/" since we mount at /mcp)
-mcp_app = mcp.http_app(path="/")
+# Stateless so server restarts don't invalidate client sessions
+mcp_app = mcp.http_app(path="/", stateless_http=True)
 
 app = FastAPI(
     title="Recipe Manager",
