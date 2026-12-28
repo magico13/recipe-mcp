@@ -55,7 +55,7 @@ jobs:
         context: .
         push: true
         tags: |
-          ghcr.io/${{ github.repository }}:latest
-          ghcr.io/${{ github.repository }}:${{ github.sha }}
+          ghcr.io/magico13/recipe-mcp:latest
+          ghcr.io/magico13/recipe-mcp:${{ github.sha }}
         cache-from: type=gha
         cache-to: type=gha,mode=max
