@@ -1,3 +1,6 @@
 fastmcp
 fastapi
 uvicorn
+
+# Development dependencies
+pytest>=8.0.0

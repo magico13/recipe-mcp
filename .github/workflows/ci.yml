@@ -27,6 +27,9 @@ jobs:
     - name: Compile check
       run: python -m compileall -q server.py data.py mcp_server.py parser.py
 
+    - name: Run tests
+      run: python -m pytest tests/ -q
+
   docker:
     needs: build
     # Only build/push on pushes to main, not on pull requests
